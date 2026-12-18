@@ -109,7 +109,6 @@ Transforming Data into Insights | Insights into Decisions
 
 ## 🎓 Education
 
-- Master's in Information Technology
 - Bachelor of Science in Mathematics
 
 ---
